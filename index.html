@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Iniciar sesion - Library</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/index.css">
+
+</head>
+
+<body>
+
+    <!-- pagina principal -->
+
+    <main class="contenedor">
+
+        <!-- imagen -->
+
+        <div class="imagen">
+
+            <img
+                src="https://i.pinimg.com/1200x/6f/40/7d/6f407d86090cd2857036ac6f1b4941c2.jpg"
+                alt="Biblioteca Library"
+            >
+
+        </div>
+
+
+        <!-- inicio de sesion -->
+
+        <section class="inicio">
+
+            <h1>Iniciar sesion</h1>
+
+            <p>
+                Ingresa a tu cuenta para continuar en Library
+            </p>
+
+
+            <!-- formulario -->
+
+            <form id="formularioInicio">
+
+                <!-- correo -->
+
+                <label for="correo">
+                    Correo electronico
+                </label>
+
+                <input
+                    type="email"
+                    id="correo"
+                    name="correo"
+                    placeholder="correo@ejemplo.com"
+                    autocomplete="email"
+                    required
+                >
+
+
+                <!-- contrasena -->
+
+                <label for="contrasena">
+                    Contrasena
+                </label>
+
+                <div class="contrasena">
+
+                    <input
+                        type="password"
+                        id="contrasena"
+                        name="contrasena"
+                        placeholder="Ingresa tu contrasena"
+                        autocomplete="current-password"
+                        required
+                    >
+
+                    <button
+                        type="button"
+                        id="mostrarContrasena"
+                        aria-label="Mostrar contrasena"
+                    ></button>
+
+                </div>
+
+
+                <!-- mensaje -->
+
+                <p id="mensaje" class="mensaje"></p>
+
+
+                <!-- recuperar contrasena -->
+
+                <a href="#" class="recuperar">
+                    ¿Olvidaste tu contrasena?
+                </a>
+
+
+                <!-- boton de inicio -->
+
+                <button
+                    type="submit"
+                    class="boton"
+                >
+                    Iniciar sesion
+                </button>
+
+            </form>
+
+
+            <!-- registro -->
+
+            <div class="registro">
+
+                <span>¿No tienes una cuenta?</span>
+
+                <a href="registro.html">
+                    Registrate
+                </a>
+
+            </div>
+
+
+            <!-- acceso para biblioteca -->
+
+            <div class="biblioteca">
+
+                <a href="biblioteca.html">
+                    Acceso para personal de biblioteca
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JavaScript -->
+
+    <script src="../js/index.js"></script>
+
+</body>
+
+</html>
